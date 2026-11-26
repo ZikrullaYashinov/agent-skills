@@ -45,6 +45,7 @@ Har bir yangi chatda agent quyidagi qat'iy siklni bajaradi:
 4. Frontend/modul o'zgarishini kiritadi va lokalizatsiyani (`uz.json` / `en.json`) yangilaydi.
 5. `build` va tegishli testlarni 1 marta ishga tushirib tekshiradi.
 6. `docs/<task>-plan.md` da bosqichni `DONE` qilib belgilaydi.
+7. **Keyingi bosqichga tavsiya (Handoff)**: Yakuniy javob oxirida foydalanuvchiga token tejash uchun yangi chat ochishni tavsiya qilib, `Phase N+1` uchun tayyor copy-paste promptni beradi (yoki oxirgi bosqich bo'lsa, barcha bosqichlar tugaganini bildiradi).
 
 ---
 
@@ -66,6 +67,15 @@ Har bir yangi chatda agent quyidagi qat'iy siklni bajaradi:
 
 ```text
 <task-name> skill bo'yicha Phase <N> (<Module>) bosqichini bajar.
+```
+
+### Yakuniy javob (Handoff) shabloni
+
+```text
+Phase <N> (<Module>) tayyor va `docs/<task>-plan.md` da `DONE` qilib belgilandi.
+Token tejash uchun yangi chat ochib, keyingi bosqichni shu prompt bilan davom ettiring:
+
+`<task-name> skill bo'yicha Phase <N+1> (<Next Module>) bosqichini bajar.`
 ```
 
 ---
