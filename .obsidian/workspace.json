@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
+          },
+          {
+            "id": "01bc46ec3ddf5a35",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/zikrulla/Downloads/Telegram Desktop/paygram_ai_support_history_api_doc.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "paygram_ai_support_history_api_doc"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -200,7 +215,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "77d6f8e03dfc2ebe",
+  "active": "01bc46ec3ddf5a35",
   "lastOpenFiles": [
     "README.md",
     "Dashboard.md",
